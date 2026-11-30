@@ -1,0 +1,23 @@
+[
+  {
+    "site": "dataflow-labs",
+    "status": "failed",
+    "error": "HTTP 403"
+  },
+  {
+    "site": "dataflow-hub",
+    "status": "failed",
+    "error": "HTTP 403"
+  },
+  {
+    "site": "autoevolve",
+    "url": "https://autoevolve.site/",
+    "path": "output/products/autoevolve.mp4",
+    "status": "recorded; review and trim loading frames"
+  },
+  {
+    "site": "foundry",
+    "status": "failed",
+    "error": "HTTP 403"
+  }
+]

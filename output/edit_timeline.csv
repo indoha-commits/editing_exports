@@ -1,0 +1,22 @@
+id,start,end,cue,type,query,asset,timing_status,search_url
+s01,0,5,five months ago,local,,original-announcement.mp4,estimated,
+s02,5,10,new applications,product,,dataflow-labs.mp4,estimated,
+s03,10,23,AutoEvolve,product,,autoevolve.mp4,estimated,
+s04,23,34,AI and machine learning,local,,research-recording.mp4,estimated,
+s05,34,42,take a step back,graphic,,reflection,estimated,
+s06,42,46,Dataflow Labs,product,,dataflow-labs.mp4,estimated,
+s07,46,55,projects research collaborations,graphic,,mission,estimated,
+s08,55,62,main objective,graphic,,purpose,estimated,
+s09,62,66,AI shifting things,video,industrial automation manufacturing,,estimated,https://www.pexels.com/videos/industrial%20automation%20manufacturing/
+s10,66,70,AI shifting things,photo,doctor computer hospital,,estimated,https://www.pexels.com/search/doctor%20computer%20hospital/
+s11,70,75,AI shifting things,video,students using computers,,estimated,https://www.pexels.com/videos/students%20using%20computers/
+s12,75,79,data,graphic,,data-title,estimated,
+s13,79,83,data integrated in our lives,video,African mobile payment smartphone,,estimated,https://www.pexels.com/videos/African%20mobile%20payment%20smartphone/
+s14,83,87,data integrated in our lives,photo,smartwatch fitness tracking,,estimated,https://www.pexels.com/search/smartwatch%20fitness%20tracking/
+s15,87,92,we do not realize,video,smartphone GPS navigation,,estimated,https://www.pexels.com/videos/smartphone%20GPS%20navigation/
+s16,92,100,data can shift your life,graphic,,information-insight-decision,estimated,
+s17,100,108,question hub,graphic,,question-box,estimated,
+s18,108,114,weekly series,graphic,,series-title,estimated,
+s19,114,121,purpose,graphic,,week-one,estimated,
+s20,121,128,my name,graphic,,lower-third,estimated,
+s21,128,130.77,thank you,graphic,,official-logo,estimated,
