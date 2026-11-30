@@ -1,0 +1,233 @@
+[
+  {
+    "id": "s01",
+    "start": 0,
+    "end": 5,
+    "cue": "five months ago",
+    "type": "local",
+    "query": "",
+    "asset": "original-announcement.mp4",
+    "timing_status": "estimated",
+    "search_url": ""
+  },
+  {
+    "id": "s02",
+    "start": 5,
+    "end": 10,
+    "cue": "new applications",
+    "type": "product",
+    "query": "",
+    "asset": "dataflow-labs.mp4",
+    "timing_status": "estimated",
+    "search_url": ""
+  },
+  {
+    "id": "s03",
+    "start": 10,
+    "end": 23,
+    "cue": "AutoEvolve",
+    "type": "product",
+    "query": "",
+    "asset": "autoevolve.mp4",
+    "timing_status": "estimated",
+    "search_url": ""
+  },
+  {
+    "id": "s04",
+    "start": 23,
+    "end": 34,
+    "cue": "AI and machine learning",
+    "type": "local",
+    "query": "",
+    "asset": "research-recording.mp4",
+    "timing_status": "estimated",
+    "search_url": ""
+  },
+  {
+    "id": "s05",
+    "start": 34,
+    "end": 42,
+    "cue": "take a step back",
+    "type": "graphic",
+    "query": "",
+    "asset": "reflection",
+    "timing_status": "estimated",
+    "search_url": ""
+  },
+  {
+    "id": "s06",
+    "start": 42,
+    "end": 46,
+    "cue": "Dataflow Labs",
+    "type": "product",
+    "query": "",
+    "asset": "dataflow-labs.mp4",
+    "timing_status": "estimated",
+    "search_url": ""
+  },
+  {
+    "id": "s07",
+    "start": 46,
+    "end": 55,
+    "cue": "projects research collaborations",
+    "type": "graphic",
+    "query": "",
+    "asset": "mission",
+    "timing_status": "estimated",
+    "search_url": ""
+  },
+  {
+    "id": "s08",
+    "start": 55,
+    "end": 62,
+    "cue": "main objective",
+    "type": "graphic",
+    "query": "",
+    "asset": "purpose",
+    "timing_status": "estimated",
+    "search_url": ""
+  },
+  {
+    "id": "s09",
+    "start": 62,
+    "end": 66,
+    "cue": "AI shifting things",
+    "type": "video",
+    "query": "industrial automation manufacturing",
+    "asset": "",
+    "timing_status": "estimated",
+    "search_url": "https://www.pexels.com/videos/industrial%20automation%20manufacturing/"
+  },
+  {
+    "id": "s10",
+    "start": 66,
+    "end": 70,
+    "cue": "AI shifting things",
+    "type": "photo",
+    "query": "doctor computer hospital",
+    "asset": "",
+    "timing_status": "estimated",
+    "search_url": "https://www.pexels.com/search/doctor%20computer%20hospital/"
+  },
+  {
+    "id": "s11",
+    "start": 70,
+    "end": 75,
+    "cue": "AI shifting things",
+    "type": "video",
+    "query": "students using computers",
+    "asset": "",
+    "timing_status": "estimated",
+    "search_url": "https://www.pexels.com/videos/students%20using%20computers/"
+  },
+  {
+    "id": "s12",
+    "start": 75,
+    "end": 79,
+    "cue": "data",
+    "type": "graphic",
+    "query": "",
+    "asset": "data-title",
+    "timing_status": "estimated",
+    "search_url": ""
+  },
+  {
+    "id": "s13",
+    "start": 79,
+    "end": 83,
+    "cue": "data integrated in our lives",
+    "type": "video",
+    "query": "African mobile payment smartphone",
+    "asset": "",
+    "timing_status": "estimated",
+    "search_url": "https://www.pexels.com/videos/African%20mobile%20payment%20smartphone/"
+  },
+  {
+    "id": "s14",
+    "start": 83,
+    "end": 87,
+    "cue": "data integrated in our lives",
+    "type": "photo",
+    "query": "smartwatch fitness tracking",
+    "asset": "",
+    "timing_status": "estimated",
+    "search_url": "https://www.pexels.com/search/smartwatch%20fitness%20tracking/"
+  },
+  {
+    "id": "s15",
+    "start": 87,
+    "end": 92,
+    "cue": "we do not realize",
+    "type": "video",
+    "query": "smartphone GPS navigation",
+    "asset": "",
+    "timing_status": "estimated",
+    "search_url": "https://www.pexels.com/videos/smartphone%20GPS%20navigation/"
+  },
+  {
+    "id": "s16",
+    "start": 92,
+    "end": 100,
+    "cue": "data can shift your life",
+    "type": "graphic",
+    "query": "",
+    "asset": "information-insight-decision",
+    "timing_status": "estimated",
+    "search_url": ""
+  },
+  {
+    "id": "s17",
+    "start": 100,
+    "end": 108,
+    "cue": "question hub",
+    "type": "graphic",
+    "query": "",
+    "asset": "question-box",
+    "timing_status": "estimated",
+    "search_url": ""
+  },
+  {
+    "id": "s18",
+    "start": 108,
+    "end": 114,
+    "cue": "weekly series",
+    "type": "graphic",
+    "query": "",
+    "asset": "series-title",
+    "timing_status": "estimated",
+    "search_url": ""
+  },
+  {
+    "id": "s19",
+    "start": 114,
+    "end": 121,
+    "cue": "purpose",
+    "type": "graphic",
+    "query": "",
+    "asset": "week-one",
+    "timing_status": "estimated",
+    "search_url": ""
+  },
+  {
+    "id": "s20",
+    "start": 121,
+    "end": 128,
+    "cue": "my name",
+    "type": "graphic",
+    "query": "",
+    "asset": "lower-third",
+    "timing_status": "estimated",
+    "search_url": ""
+  },
+  {
+    "id": "s21",
+    "start": 128,
+    "end": 130.77,
+    "cue": "thank you",
+    "type": "graphic",
+    "query": "",
+    "asset": "official-logo",
+    "timing_status": "estimated",
+    "search_url": ""
+  }
+]
